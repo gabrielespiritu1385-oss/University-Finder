@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Universities in Bulacan and Manila</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f6f9;
+}
+
+/* HEADER */
+
+header{
+background:#1e3a5f;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* NAV */
+
+nav{
+background:#2c5282;
+text-align:center;
+padding:10px;
+}
+
+nav button{
+background:#f4b400;
+border:none;
+padding:10px 18px;
+margin:5px;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+}
+
+nav button:hover{
+background:#e0a600;
+}
+
+/* GRID */
+
+.container{
+width:90%;
+margin:auto;
+margin-top:30px;
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+/* SCHOOL CARD */
+
+.school{
+background:white;
+border-radius:10px;
+overflow:hidden;
+cursor:pointer;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.school:hover{
+transform:translateY(-5px);
+}
+
+.school img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.school-content{
+padding:15px;
+}
+
+/* FULL PAGE */
+
+.fullpage{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgb(224, 231, 218);
+padding:40px;
+overflow:auto;
+}
+
+.fullpage img{
+width:100%;
+max-width:600px;
+margin-bottom:20px;
+border-radius:10px;
+}
+
+.fullpage p{
+font-size:20px;
+line-height:1.6;
+}
+
+.back{
+background:#e74c3c;
+color:white;
+border:none;
+padding:10px 20px;
+margin-bottom:20px;
+cursor:pointer;
+border-radius:5px;
+}
+
+.back:hover{
+background:#c0392b;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>University Finder</h1>
+<p>Choose Your Future U</p>
+</header>
+
+<nav>
+<button onclick="filterSchools('all')">All</button>
+<button onclick="filterSchools('bulacan')">Bulacan</button>
+<button onclick="filterSchools('manila')">Manila</button>
+</nav>
+
+<div class="container" id="mainPage">
+
+<!-- BulSU -->
+<div class="school bulacan" onclick="openPage('bulsuPage')">
+<img src="Bulsu Logo.png">
+<div class="school-content">
+<h2>Bulacan State University</h2>
+<p>Malolos, Bulacan</p>
+</div>
+</div>
+
+<!-- NU Baliwag -->
+<div class="school bulacan" onclick="openPage('nuPage')">
+<img src="Nu Logo.png">
+<div class="school-content">
+<h2>National University Baliwag</h2>
+<p>Baliwag, Bulacan</p>
+</div>
+</div>
+
+<!-- PUP -->
+<div class="school bulacan" onclick="openPage('pupPage')">
+<img src="Pup Logo.png">
+<div class="school-content">
+<h2>Polytechnic University of the Philippines</h2>
+<p>Santa Maria, Bulacan</p>
+</div>
+</div>
+
+<!-- FEU -->
+<div class="school manila" onclick="openPage('feuPage')">
+<img src="FEU logo.png">
+<div class="school-content">
+<h2>Far Eastern University</h2>
+<p>Manila</p>
+</div>
+</div>
+
+<!-- UST -->
+<div class="school manila" onclick="openPage('ustPage')">
+<img src="Ust logo.png">
+<div class="school-content">
+<h2>University Of Santo Tomas</h2>
+<p>Manila</p>
+</div>
+</div>
+
+<!-- LA SALLE -->
+<div class="school manila" onclick="openPage('lasallePage')">
+<img src="lasalle logo.png">
+<div class="school-content">
+<h2>De La Salle University</h2>
+<p>Manila</p>
+</div>
+</div>
+
+</div>
+
+
+<!-- FULL PAGES -->
+
+<div id="bulsuPage" class="fullpage">
+<button class="back" onclick="closePage()">← Back</button>
+<h1>Bulacan State University</h1>
+<img src="BULACAN STATE UNIVERISTY.png">
+<p><strong>Bulacan State University</strong> is a major public university located in Malolos, Bulacan, Philippines. Established in 1904, it is one of the leading state universities in Central Luzon and is known for providing quality and affordable higher education. Because it is a state university, BulSU plays an important role in making college education more accessible to Filipino students.</p>
+<br>
+<p>The university offers a wide variety of undergraduate and graduate programs in fields such as engineering, information technology, business administration, education, architecture, hospitality management, criminology, and the arts and sciences. BulSU is also recognized for its strong academic programs, research initiatives, and community extension services that contribute to regional development.</p>
+<br>
+<p>The main campus in Malolos features modern academic buildings, laboratories, libraries, and student facilities designed to support learning and student activities. The university also has several satellite campuses across Bulacan, allowing more students in the province to access higher education.</p>
+<br>
+<p>Students at Bulacan State University benefit from a supportive academic environment that encourages leadership, innovation, and community involvement while preparing graduates for professional careers and public service.</p>
+<br><br>
+<h1>Tuition Fees</h1>
+<p><b>₱0</b> tuition fee for eligible Filipino students under the government program<br>
+
+<b>₱3,000 – ₱8,000</b> per semester for miscellaneous and other school fees</p>
+</div>
+
+<div id="nuPage" class="fullpage">
+<button class="back" onclick="closePage()">← Back</button>
+<h1>National University Baliwag</h1>
+<img src="nu.png">
+<p><strong>NU Baliwag</strong> is a private higher education institution located in Baliwag, Bulacan, Philippines. As part of the National University system, the Baliwag campus aims to provide quality education with a focus on accessible programs, modern facilities, and student-centered learning. The campus serves students from Bulacan and nearby areas who want a mix of practical skills and academic excellence.</p>
+<br>
+<p>NU Baliwag offers programs in business administration, information technology, education, hospitality management, nursing, and the arts and sciences. The university emphasizes holistic development, combining academic knowledge with leadership, innovation, and community engagement opportunities.</p>
+<br>
+<p>The campus features well-equipped classrooms, computer and science laboratories, and library facilities, ensuring students have the resources needed for learning and research. NU Baliwag also supports extracurricular activities, seminars, and community outreach programs to enhance student growth beyond academics.</p>
+<br><br>
+<h1>Tuition Fees</h1>
+<p><b>₱30,000 – ₱60,000</b> per semester for most undergraduate programs</p>
+</div>
+
+<div id="pupPage" class="fullpage">
+<button class="back" onclick="closePage()">← Back</button>
+<h1>Polytechnic University of the Philippines</h1>
+<img src="PUP.png">
+<p><strong>Polytechnic University of the Philippines</strong> is a state university located in Pulong Buhangin, Santa Maria, Bulacan. Established in 2005, it is an extension campus of the Polytechnic University of the Philippines that provides affordable and quality education to students in the province. The campus offers undergraduate programs in fields such as information technology, engineering, education, business, and hospitality management, helping prepare students for professional careers.</p>
+<br>
+<p>The Pulang Buhangin campus offers programs in accountancy, business administration, engineering, education, information technology, and public administration, combining theoretical knowledge with practical training. PUP emphasizes academic excellence, critical thinking, and community engagement, preparing students for professional careers or further studies.</p>
+<br>
+<p>The campus features modern classrooms, laboratories, libraries, and student support facilities, ensuring a conducive learning environment. Students also have access to seminars, research projects, and extracurricular activities, promoting holistic development beyond academics.</p>
+<br><br>
+<h1>Tuition Fees</h1>
+<p><b>₱0</b> tuition fee for eligible Filipino students
+<br>
+<b>₱3,000 – ₱8,000</b> per semester for miscellaneous and other school fees</p>
+</div>
+
+<div id="feuPage" class="fullpage">
+<button class="back" onclick="closePage()">← Back</button>
+<h1>Far Eastern University</h1>
+<img src="FEU .png">
+<p><strong>Far Eastern University</strong> is one of the most well-known private universities in Manila, Philippines, founded in 1928 by Nicanor Reyes Sr. The university is located along Nicanor Reyes Street in the historic University Belt, an area famous for having many major universities.</p>
+<br>
+<p>FEU is recognized for its strong academic programs, modern facilities, and vibrant student life. The university offers a wide range of undergraduate and graduate programs in fields such as business, accountancy, education, engineering, nursing, medical technology, tourism, hospitality management, and the arts and sciences.</p>
+<br>
+<p>The campus is also known for its Art Deco architecture and several buildings designed by National Artist Pablo Antonio, making it one of the most historically significant campuses in the Philippines. FEU promotes academic excellence, leadership, and social responsibility among its students while providing opportunities for research, community engagement, and extracurricular activities.</p>
+<br>
+<p>Students at FEU are often called “Tamaraws,” named after the university’s mascot, the Tamaraw, a rare buffalo native to the Philippines. The university is also active in sports and is a long-time member of the University Athletic Association of the Philippines (UAAP).</p>
+<br><br>
+<h1>Tuition Fees</h1>
+<p><b>₱40,000 – ₱70,000</b> per semester for many undergraduate programs<br>
+
+<b>₱80,000 – ₱120,000+</b> per year on average<br></p>
+</div>
+
+<div id="ustPage" class="fullpage">
+<button class="back" onclick="closePage()">← Back</button>
+<h1>University Of Santo Tomas</h1>
+<img src="Ust .png">
+<p><strong>University Of Santo Tomas</strong> is a prestigious private university located in Manila, Philippines. Founded in 1611, it is the oldest existing university in Asia and is recognized for its rich history, academic excellence, and contributions to Philippine education and culture. UST is a Catholic institution run by the Order of Preachers (Dominicans), emphasizing the integration of faith, reason, and service in its educational approach.</p>
+<br>
+<p>The university offers a wide array of programs in medicine, law, engineering, architecture, nursing, business, arts and sciences, education, and health sciences. UST combines strong academics with opportunities in research, leadership, and community engagement. The campus is home to historic buildings, libraries, laboratories, and modern facilities, including the famous UST Main Building, a National Cultural Treasure known for its Art Deco architecture.</p>
+<br>
+<p>Students are part of a vibrant campus life that includes cultural events, student organizations, sports, and volunteer programs, fostering holistic development and professional readiness.</p>\
+<br><br>
+<h1>Tuition Fees</h1>
+<p><b>₱40,000 – ₱80,000</b> per semester for most undergraduate programs</p>
+</div>
+
+<div id="lasallePage" class="fullpage">
+<button class="back" onclick="closePage()">← Back</button>
+<h1>De La Salle University</h1>
+<img src="lasalle .png">
+<p><strong>De La Salle University</strong> is a leading private Catholic university located in Manila, Philippines. Established in 1911 by the Brothers of the Christian Schools, DLSU is renowned for its high-quality academic programs, modern campus facilities, and emphasis on values-based education. The university aims to develop students who are competent, innovative, and socially responsible.</p>
+<br>
+<p>DLSU offers a wide range of programs in business, engineering, computer science, accountancy, law, education, social sciences, and the arts and sciences. The university is recognized for its strong research initiatives, modern laboratories, and industry partnerships that provide students with practical learning opportunities. The Manila campus features state-of-the-art classrooms, libraries, research centers, and recreational facilities, creating a holistic learning environment.</p>
+<br>
+<p>Students benefit from extracurricular activities, leadership programs, and community service opportunities, helping them grow academically, socially, and personally. DLSU is also active in sports and cultural competitions, promoting teamwork and school spirit.</p>
+<br><br>
+<h1>Tuition Fees</h1>
+<p><b>₱60,000 – ₱120,000</b> per semester for most undergraduate programs</p>
+</div>
+
+
+<script>
+
+function openPage(page){
+
+document.getElementById("mainPage").style.display="none";
+document.getElementById(page).style.display="block";
+
+}
+
+function closePage(){
+
+document.getElementById("mainPage").style.display="grid";
+
+let pages=document.querySelectorAll(".fullpage");
+
+pages.forEach(function(p){
+p.style.display="none";
+});
+
+}
+
+function filterSchools(location){
+
+let schools=document.querySelectorAll(".school");
+
+schools.forEach(function(school){
+
+if(location==="all"){
+school.style.display="block";
+}
+
+else if(school.classList.contains(location)){
+school.style.display="block";
+}
+
+else{
+school.style.display="none";
+}
+
+});
+
+}
+
+</script>
+
+</body>
+</html>
